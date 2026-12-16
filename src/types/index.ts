@@ -13,3 +13,23 @@ export interface BlogPost {
   draft?: boolean;
   content: string;
 }
+
+export interface YouTubeShort {
+  id: string;
+  title: string;
+  description: string;
+  category: string;
+  duration: string;
+  isoDuration?: string;
+  uploadDate: string;
+  youtubeUrl: string;
+  relatedPostSlug?: string;
+  isLocalDraft?: boolean;
+}
+
+export interface ShortsCatalog {
+  channelUrl?: string;
+  shorts: YouTubeShort[];
+}
+
+export type ActiveView = 'home' | 'category' | 'post' | 'shorts';

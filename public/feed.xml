@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>CyberAiSecure — AI &amp; Cloud Security Engineering</title>
+    <link>https://cyberaisecure.com/</link>
+    <description>Technical engineering publication on artificial intelligence security, LLM vulnerabilities, critical CVE mitigations, cloud defense architectures, and 60-second security video briefs.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 27 Oct 2026 12:00:00 GMT</lastBuildDate>
+    <atom:link href="https://cyberaisecure.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PHP2Shell Mitigation Guide: Defending Against CVE-2026-109618 &amp; CVE-2026-109619</title>
+      <link>https://cyberaisecure.com/posts/php2shell-mitigation-guide-critical-rce-vulnerabilities/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/php2shell-mitigation-guide-critical-rce-vulnerabilities/</guid>
+      <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
+      <category>CVE Info</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>PHP2Shell (CVE-2026-109618 &amp; CVE-2026-109619) exposes millions of web servers to unauthenticated RCE. Learn immediate patching, php.ini workarounds, and FPM hardening.</description>
+    </item>
+    <item>
+      <title>Securing Model Context Protocol (MCP) Servers: Defending Against Tool Poisoning, Rug Pulls, and OWASP Agentic AI Risks</title>
+      <link>https://cyberaisecure.com/posts/securing-mcp-servers-tool-poisoning-owasp-agentic-ai-guide/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/securing-mcp-servers-tool-poisoning-owasp-agentic-ai-guide/</guid>
+      <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
+      <category>Security Insights</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>Learn how to defend Model Context Protocol (MCP) servers against Tool Poisoning Attacks (MCP03), silent rug pulls, and OWASP Agentic AI risks (ASI01–ASI10) with Python manifest verification.</description>
+    </item>
+    <item>
+      <title>Why Enterprise AI Security is Mandatory: Navigating 2026 OWASP LLM Risks</title>
+      <link>https://cyberaisecure.com/posts/why-enterprise-ai-security-required-owasp-llm-risks-2026/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/why-enterprise-ai-security-required-owasp-llm-risks-2026/</guid>
+      <pubDate>Sun, 18 Oct 2026 12:00:00 GMT</pubDate>
+      <category>Security Insights</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>Generative AI introduces massive operational risks. Learn why traditional InfoSec fails against prompt injection, excessive agency, and data poisoning in agentic workflows.</description>
+    </item>
+    <item>
+      <title>Implementing Least Privilege in Linux: Sudo Hardening &amp; Access Control</title>
+      <link>https://cyberaisecure.com/posts/linux-least-privilege-sudo-hardening-security/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/linux-least-privilege-sudo-hardening-security/</guid>
+      <pubDate>Sun, 18 Oct 2026 12:00:00 GMT</pubDate>
+      <category>Security Insights</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>Root access is an enterprise liability. Learn how to harden Linux environments by enforcing least privilege through strict sudoers policies, systemd capabilities, and MAC.</description>
+    </item>
+    <item>
+      <title>Zero-Trust Architecture: Implementation Blueprint for Small Teams &amp; Startups</title>
+      <link>https://cyberaisecure.com/posts/zero-trust-architecture-implementation-blueprint-small-teams/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/zero-trust-architecture-implementation-blueprint-small-teams/</guid>
+      <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
+      <category>Security Insights</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>Zero Trust isn&apos;t just for massive enterprises. Learn how small teams can ditch legacy VPNs for identity-first access control (ZTNA) and micro-segmentation.</description>
+    </item>
+    <item>
+      <title>Securing GitHub Actions: Complete CI/CD Pipeline Security &amp; Hardening Guide</title>
+      <link>https://cyberaisecure.com/posts/securing-github-actions-cicd-pipeline-security-guide/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/securing-github-actions-cicd-pipeline-security-guide/</guid>
+      <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
+      <category>Security Insights</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>Secure your CI/CD pipeline against supply chain attacks. Master GitHub Actions hardening: pin commit SHAs, configure OIDC, restrict permissions, and run SAST.</description>
+    </item>
+    <item>
+      <title>Preparing for Post-Quantum Cryptography: Migration Roadmap &amp; FIPS Standards Guide</title>
+      <link>https://cyberaisecure.com/posts/post-quantum-cryptography-migration-roadmap-fips/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/post-quantum-cryptography-migration-roadmap-fips/</guid>
+      <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
+      <category>Security Insights</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>Shor&apos;s algorithm breaks RSA and ECC encryption. Learn how to defend against Harvest Now, Decrypt Later (HNDL) and migrate to NIST FIPS 203/204/205 standards.</description>
+    </item>
+    <item>
+      <title>Continuous Threat Exposure Management (CTEM) vs. Traditional Vulnerability Management</title>
+      <link>https://cyberaisecure.com/posts/ctem-framework-vs-traditional-vulnerability-management/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/ctem-framework-vs-traditional-vulnerability-management/</guid>
+      <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
+      <category>Security Insights</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>CVSS scores cause alert fatigue. Learn how the Continuous Threat Exposure Management (CTEM) framework prioritizes real-world exploitability using EPSS and CISA KEV.</description>
+    </item>
+    <item>
+      <title>Defending Against AI Phishing, Deepfake Social Engineering &amp; Vishing Attacks</title>
+      <link>https://cyberaisecure.com/posts/defending-against-ai-phishing-deepfakes-vishing/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/defending-against-ai-phishing-deepfakes-vishing/</guid>
+      <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
+      <category>Security Insights</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>Generative AI and voice cloning have weaponized social engineering. Learn how to prevent synthetic executive impersonation and deepfake fraud with out-of-band verification.</description>
+    </item>
+    <item>
+      <title>Securing the AI Supply Chain: Mitigating Third-Party LLM Risks &amp; OWASP Vulnerabilities</title>
+      <link>https://cyberaisecure.com/posts/securing-ai-supply-chain-llm-risks/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/securing-ai-supply-chain-llm-risks/</guid>
+      <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
+      <category>Security Insights</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>Downloading an LLM can mean executing untrusted code. Learn to secure your AI supply chain against OWASP Top 10 risks, serialization attacks, and trojaned weights.</description>
+    </item>
+    <item>
+      <title>Beyond Prompt Injection: Deep Dive into Indirect Prompt Exploits</title>
+      <link>https://cyberaisecure.com/posts/beyond-prompt-injection-indirect-exploits/</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/posts/beyond-prompt-injection-indirect-exploits/</guid>
+      <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
+      <category>Security Insights</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>Direct prompt injection targets chat interfaces, but indirect injection poisons the AI supply chain. Learn how to defend against poisoned PDFs, emails, and RAG pipelines.</description>
+    </item>
+  </channel>
+</rss>

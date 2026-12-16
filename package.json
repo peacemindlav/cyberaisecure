@@ -10,7 +10,10 @@
     "postbuild": "tsx scripts/generate-static-pages.ts",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "short:add": "tsx scripts/manage-shorts.ts add",
+    "short:remove": "tsx scripts/manage-shorts.ts remove",
+    "short:list": "tsx scripts/manage-shorts.ts list"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

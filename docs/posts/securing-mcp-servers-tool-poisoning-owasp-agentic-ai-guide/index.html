@@ -5,12 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Securing MCP Servers &amp; Tool Poisoning | CyberAiSecure</title>
     <meta name="description" content="Learn how to defend Model Context Protocol (MCP) servers against Tool Poisoning Attacks (MCP03), silent rug pulls, and OWASP Agentic AI risks (ASI01–ASI10) with Python manifest verification." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/favicon.svg" />
     <link rel="canonical" href="https://cyberaisecure.com/posts/securing-mcp-servers-tool-poisoning-owasp-agentic-ai-guide/" />
-    
-    <!-- Adsterra Advertising Scripts -->
-    <script data-cfasync="false" src="https://bauval.org/14/84c11d1b3f48c48c915416435bcc03ab"></script>
+    <link rel="alternate" type="application/rss+xml" title="CyberAiSecure RSS Feed" href="https://cyberaisecure.com/feed.xml" />
     
     <!-- Open Graph / Social -->
     <meta property="og:type" content="article" />
@@ -18,6 +17,7 @@
     <meta property="og:title" content="Securing MCP Servers &amp; Tool Poisoning | CyberAiSecure" />
     <meta property="og:description" content="Learn how to defend Model Context Protocol (MCP) servers against Tool Poisoning Attacks (MCP03), silent rug pulls, and OWASP Agentic AI risks (ASI01–ASI10) with Python manifest verification." />
     <meta property="og:image" content="https://cyberaisecure.com/og-default.png" />
+    <meta property="og:image:alt" content="CyberAiSecure — AI &amp; Cloud Security Engineering" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:site_name" content="CyberAiSecure" />
@@ -28,35 +28,62 @@
     <meta name="twitter:description" content="Learn how to defend Model Context Protocol (MCP) servers against Tool Poisoning Attacks (MCP03), silent rug pulls, and OWASP Agentic AI risks (ASI01–ASI10) with Python manifest verification." />
     <meta name="twitter:image" content="https://cyberaisecure.com/og-default.png" />
 
-    <!-- Schema.org Article Structured Data -->
+    <!-- Schema.org Article & Breadcrumb Structured Data -->
     <script id="schema-json-ld" type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Securing Model Context Protocol (MCP) Servers: Defending Against Tool Poisoning, Rug Pulls, and OWASP Agentic AI Risks",
-  "description": "Learn how to defend Model Context Protocol (MCP) servers against Tool Poisoning Attacks (MCP03), silent rug pulls, and OWASP Agentic AI risks (ASI01–ASI10) with Python manifest verification.",
-  "url": "https://cyberaisecure.com/posts/securing-mcp-servers-tool-poisoning-owasp-agentic-ai-guide/",
-  "image": "https://cyberaisecure.com/og-default.png",
-  "datePublished": "2026-10-21",
-  "dateModified": "2026-10-21",
-  "author": {
-    "@type": "Person",
-    "name": "CyberAiSecure Team"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "CyberAiSecure",
-    "url": "https://cyberaisecure.com/",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://cyberaisecure.com/logo.svg"
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Securing Model Context Protocol (MCP) Servers: Defending Against Tool Poisoning, Rug Pulls, and OWASP Agentic AI Risks",
+      "description": "Learn how to defend Model Context Protocol (MCP) servers against Tool Poisoning Attacks (MCP03), silent rug pulls, and OWASP Agentic AI risks (ASI01–ASI10) with Python manifest verification.",
+      "url": "https://cyberaisecure.com/posts/securing-mcp-servers-tool-poisoning-owasp-agentic-ai-guide/",
+      "image": "https://cyberaisecure.com/og-default.png",
+      "datePublished": "2026-10-21",
+      "dateModified": "2026-10-21",
+      "author": {
+        "@type": "Person",
+        "name": "CyberAiSecure Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CyberAiSecure",
+        "url": "https://cyberaisecure.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cyberaisecure.com/logo.svg"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://cyberaisecure.com/posts/securing-mcp-servers-tool-poisoning-owasp-agentic-ai-guide/"
+      },
+      "keywords": "Agentic AI Security, Model Context Protocol, MCP Tool Poisoning, OWASP Agentic Top 10, Zero Trust AI, Supply Chain Security, MCP tool poisoning attack, OWASP Top 10 for Agentic Applications 2026, OWASP MCP Top 10"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cyberaisecure.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Security Insights",
+          "item": "https://cyberaisecure.com/category/security-insights/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Securing Model Context Protocol (MCP) Servers: Defending Against Tool Poisoning, Rug Pulls, and OWASP Agentic AI Risks",
+          "item": "https://cyberaisecure.com/posts/securing-mcp-servers-tool-poisoning-owasp-agentic-ai-guide/"
+        }
+      ]
     }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://cyberaisecure.com/posts/securing-mcp-servers-tool-poisoning-owasp-agentic-ai-guide/"
-  },
-  "keywords": "Agentic AI Security, Model Context Protocol, MCP Tool Poisoning, OWASP Agentic Top 10, Zero Trust AI, Supply Chain Security, MCP tool poisoning attack, OWASP Top 10 for Agentic Applications 2026, OWASP MCP Top 10"
+  ]
 }
     </script>
 
@@ -92,31 +119,41 @@
         }
       }(window.location))
     </script>
-    <script type="module" crossorigin src="/assets/index-B3n7vBNM.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BAdrrZ6w.css">
+    <script type="module" crossorigin src="/assets/index-D5V5TL0B.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-9gbTqoHJ.css">
   </head>
   <body class="bg-slate-50 text-slate-900 dark:bg-[#0c1017] dark:text-slate-100 antialiased font-sans transition-colors duration-150">
     <div id="root">
       <div class="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-[#0c1017] dark:text-slate-100 font-sans">
-        <header class="sticky top-0 z-40 bg-white/95 dark:bg-[#0c1017]/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
-          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-            <a href="/" class="flex items-center gap-2.5 text-slate-900 dark:text-white font-bold">
-              <div class="w-8 h-8 rounded-lg bg-[#d92338] text-white flex items-center justify-center font-mono font-extrabold text-sm">C</div>
-              <div class="flex flex-col">
-                <span class="text-base sm:text-lg font-extrabold tracking-tight leading-none">CyberAi<span class="text-[#d92338]">Secure</span></span>
-                <span class="text-[9px] font-mono text-slate-600 dark:text-slate-400 tracking-wider uppercase mt-0.5">Security &amp; Architecture</span>
-              </div>
-            </a>
-            <nav aria-label="Primary Navigation" class="flex items-center gap-2 sm:gap-3 text-xs font-mono text-slate-600 dark:text-slate-400">
-              <a href="/category/cve-info/" class="px-2 py-1 hover:text-slate-900 dark:hover:text-white transition-colors">CVE Info</a>
-              <a href="/category/security-insights/" class="px-2 py-1 hover:text-slate-900 dark:hover:text-white transition-colors">Insights</a>
-              <a href="/about/" class="px-2 py-1 hover:text-slate-900 dark:hover:text-white transition-colors">About</a>
-            </nav>
+        
+    <header class="sticky top-0 z-40 bg-white/95 dark:bg-[#0c1017]/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <a href="/" class="flex items-center gap-2.5 text-slate-900 dark:text-white font-bold group">
+          <div class="w-8 h-8 rounded-lg bg-[#d92338] text-white flex items-center justify-center font-mono font-extrabold text-sm shadow-sm group-hover:bg-[#b81d2e] transition-colors">C</div>
+          <div class="flex flex-col">
+            <span class="text-base sm:text-lg font-extrabold tracking-tight leading-none">CyberAi<span class="text-[#d92338]">Secure</span></span>
+            <span class="text-[9px] font-mono text-slate-600 dark:text-slate-400 tracking-wider uppercase mt-0.5">Security &amp; Architecture</span>
           </div>
-        </header>
+        </a>
+        <nav aria-label="Primary Navigation" class="flex items-center gap-1.5 sm:gap-3 text-xs font-mono text-slate-600 dark:text-slate-400">
+          <a href="/category/cve-info/" class="px-2 py-1 hover:text-slate-900 dark:hover:text-white transition-colors">CVE Info</a>
+          <a href="/category/security-insights/" class="px-2 py-1 hover:text-slate-900 dark:hover:text-white transition-colors">Insights</a>
+          <a href="/shorts/" class="px-2 py-1 text-[#d92338] font-semibold hover:opacity-80 transition-opacity">Shorts</a>
+          <a href="/about/" class="hidden sm:inline px-2 py-1 hover:text-slate-900 dark:hover:text-white transition-colors">About</a>
+        </nav>
+      </div>
+    </header>
 
         <main class="flex-1 w-full">
           <article class="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 font-sans">
+            <nav aria-label="Breadcrumb" class="mb-5 text-xs font-mono text-slate-500 dark:text-slate-400 flex flex-wrap items-center gap-1.5">
+              <a href="/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Home</a>
+              <span aria-hidden="true">/</span>
+              <a href="/category/security-insights/" class="hover:text-[#d92338] transition-colors">Security Insights</a>
+              <span aria-hidden="true">/</span>
+              <span class="text-slate-700 dark:text-slate-300 truncate max-w-[260px] sm:max-w-md">Securing Model Context Protocol (MCP) Servers: Defending Against Tool Poisoning, Rug Pulls, and OWASP Agentic AI Risks</span>
+            </nav>
+
             <div class="flex items-center justify-between pb-6 mb-8 border-b border-slate-200 dark:border-slate-800">
               <a href="/" class="inline-flex items-center gap-2 text-xs font-mono text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors">
                 <span>← Back to All Posts</span>
@@ -126,9 +163,9 @@
 
             <header class="space-y-4 mb-8">
               <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
-                <span class="font-bold text-[#d92338] tracking-wider uppercase">Security Insights</span>
+                <a href="/category/security-insights/" class="font-bold text-[#d92338] tracking-wider uppercase hover:underline">Security Insights</a>
                 <span class="text-slate-300 dark:text-slate-700">·</span>
-                <span class="text-slate-500 dark:text-slate-400">2026-10-21</span>
+                <time datetime="2026-10-21" class="text-slate-500 dark:text-slate-400">2026-10-21</time>
                 <span class="text-slate-300 dark:text-slate-700">·</span>
                 <span class="text-slate-500 dark:text-slate-400">14 min read</span>
               </div>
@@ -146,12 +183,13 @@
                     </div>
             </header>
 
-            <!-- Adsterra 320x50 Sponsor Banner (Beginning of Article) -->
+            <!-- Adsterra 320x50 Sponsor Banner (Lazy-Loaded at Beginning of Article) -->
             <div class="my-8 pt-2 flex flex-col items-center justify-center">
               <span class="text-[10px] font-mono tracking-wider uppercase text-slate-400 dark:text-slate-500 mb-1.5 select-none">Advertisement</span>
               <div class="w-[320px] h-[50px] overflow-hidden flex items-center justify-center bg-slate-100/50 dark:bg-slate-900/50 rounded border border-slate-200/60 dark:border-slate-800/60">
                 <iframe
                   title="Adsterra Sponsor Banner"
+                  loading="lazy"
                   srcdoc="<!DOCTYPE html><html><head><base target=&quot;_blank&quot;><style>body{margin:0;padding:0;overflow:hidden;display:flex;justify-content:center;align-items:center;background:transparent;}</style></head><body><script>atOptions={'key':'82aa05d42b853e9f85ecae372d433731','format':'iframe','height':50,'width':320,'params':{}};</script><script src=&quot;https://bauval.org/22/82aa05d42b853e9f85ecae372d433731&quot;></script></body></html>"
                   width="320"
                   height="50"
@@ -163,8 +201,7 @@
             </div>
 
             <div class="prose dark:prose-invert max-w-none text-slate-800 dark:text-slate-200 text-sm sm:text-base leading-relaxed space-y-4 font-sans">
-              <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-8 mb-3 tracking-tight">Securing Model Context Protocol (MCP) Servers: Defending Against Tool Poisoning, Rug Pulls, and OWASP Agentic AI Risks</h1>
-<p class="text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base my-3.5"><strong class="font-bold text-slate-950 dark:text-white">Published by CyberAiSecure Team · October 22, 2026 · 14 min read</strong>  
+              <p class="text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base my-3.5"><strong class="font-bold text-slate-950 dark:text-white">Published by CyberAiSecure Team · October 22, 2026 · 14 min read</strong>  
 <strong class="font-bold text-slate-950 dark:text-white">Topics:</strong> <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[#d92338] dark:text-rose-400 font-mono text-xs border border-slate-200 dark:border-slate-700/80">#AgenticAISecurity</code> <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[#d92338] dark:text-rose-400 font-mono text-xs border border-slate-200 dark:border-slate-700/80">#ModelContextProtocol</code> <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[#d92338] dark:text-rose-400 font-mono text-xs border border-slate-200 dark:border-slate-700/80">#MCPToolPoisoning</code> <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[#d92338] dark:text-rose-400 font-mono text-xs border border-slate-200 dark:border-slate-700/80">#OWASPAgenticTop10</code> <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[#d92338] dark:text-rose-400 font-mono text-xs border border-slate-200 dark:border-slate-700/80">#OWASPMCPTop10</code> <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[#d92338] dark:text-rose-400 font-mono text-xs border border-slate-200 dark:border-slate-700/80">#ZeroTrustAI</code></p>
 <p class="text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base my-3.5">As enterprise engineering teams transition from passive chat interfaces to autonomous AI agents, the <strong class="font-bold text-slate-950 dark:text-white">Model Context Protocol (MCP)</strong> has emerged as the de facto open standard for connecting Large Language Models (LLMs) to internal databases, source code repositories, local file systems, and third-party APIs. By standardizing how agents discover and invoke external capabilities over JSON-RPC 2.0, MCP eliminates custom integration boilerplate.</p>
 <p class="text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base my-3.5">However, this rapid standardization has opened a massive, largely unmonitored attack surface. According to the <em class="italic text-slate-800 dark:text-slate-200">2026 State of Product Security Report</em> by Cycode, <strong class="font-bold text-slate-950 dark:text-white">81% of organizations lack full visibility into how AI tooling operates across their Software Development Lifecycle (SDLC)</strong>, while <strong class="font-bold text-slate-950 dark:text-white">65% report escalated security risk directly tied to agentic integrations</strong>. Even more alarming, over <strong class="font-bold text-slate-950 dark:text-white">30 MCP-specific CVEs</strong> were disclosed in January and February 2026 alone—highlighted by <strong class="font-bold text-slate-950 dark:text-white"><code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[#d92338] dark:text-rose-400 font-mono text-xs border border-slate-200 dark:border-slate-700/80">CVE-2025-6514</code></strong> (CVSS 9.6), a critical remote code execution vulnerability in the widely used <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[#d92338] dark:text-rose-400 font-mono text-xs border border-slate-200 dark:border-slate-700/80">mcp-remote</code> connector package with more than 437,000 downloads.</p>
@@ -526,7 +563,7 @@ if __name__ == &quot;__main__&quot;:
 <hr class="border-slate-200 dark:border-slate-800 my-8" />
 <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-8 mb-3 pb-1 border-b border-slate-200 dark:border-slate-800 tracking-tight">Related Security Blueprints on CyberAiSecure</h2>
 <ul class="list-disc list-outside ml-5 space-y-2 my-4 text-slate-700 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
-        <li><a href="/posts/post-quantum-cryptography-migration-roadmap-fips"  class="text-[#d92338] dark:text-rose-400 underline underline-offset-2 hover:opacity-80 transition-opacity font-medium">Preparing for Post-Quantum Cryptography: Migration Roadmap &amp; FIPS Standards Guide</a></li><li><a href="/posts/zero-trust-architecture-implementation-blueprint-small-teams"  class="text-[#d92338] dark:text-rose-400 underline underline-offset-2 hover:opacity-80 transition-opacity font-medium">Zero Trust Architecture: Practical Implementation Blueprint for Small Engineering Teams</a></li>
+        <li><a href="/posts/post-quantum-cryptography-migration-roadmap-fips/"  class="text-[#d92338] dark:text-rose-400 underline underline-offset-2 hover:opacity-80 transition-opacity font-medium">Preparing for Post-Quantum Cryptography: Migration Roadmap &amp; FIPS Standards Guide</a></li><li><a href="/posts/zero-trust-architecture-implementation-blueprint-small-teams/"  class="text-[#d92338] dark:text-rose-400 underline underline-offset-2 hover:opacity-80 transition-opacity font-medium">Zero Trust Architecture: Practical Implementation Blueprint for Small Engineering Teams</a></li>
       </ul>
 <hr class="border-slate-200 dark:border-slate-800 my-8" />
 <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-8 mb-3 pb-1 border-b border-slate-200 dark:border-slate-800 tracking-tight">References &amp; Technical Standards Cited</h2>
@@ -540,6 +577,78 @@ if __name__ == &quot;__main__&quot;:
                     <span class="text-xs font-mono text-slate-600 dark:text-slate-400">#Agentic AI Security</span> <span class="text-xs font-mono text-slate-600 dark:text-slate-400">#Model Context Protocol</span> <span class="text-xs font-mono text-slate-600 dark:text-slate-400">#MCP Tool Poisoning</span> <span class="text-xs font-mono text-slate-600 dark:text-slate-400">#OWASP Agentic Top 10</span> <span class="text-xs font-mono text-slate-600 dark:text-slate-400">#Zero Trust AI</span> <span class="text-xs font-mono text-slate-600 dark:text-slate-400">#Supply Chain Security</span> <span class="text-xs font-mono text-slate-600 dark:text-slate-400">#MCP tool poisoning attack</span> <span class="text-xs font-mono text-slate-600 dark:text-slate-400">#OWASP Top 10 for Agentic Applications 2026</span> <span class="text-xs font-mono text-slate-600 dark:text-slate-400">#OWASP MCP Top 10</span>
                   </div>
 
+            
+            <section aria-labelledby="related-blueprints-heading" class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800">
+              <div class="flex items-center justify-between mb-5">
+                <h2 id="related-blueprints-heading" class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                  Related Security Blueprints
+                </h2>
+                <a href="/shorts/" class="text-xs font-mono font-semibold text-[#d92338] hover:underline">
+                  Watch 60s Shorts →
+                </a>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                
+                  <article class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#121824] p-4 flex flex-col justify-between">
+                    <div class="space-y-2">
+                      <a href="/category/security-insights/" class="text-[11px] font-mono font-bold uppercase tracking-wider text-[#d92338] hover:underline">
+                        Security Insights
+                      </a>
+                      <h3 class="text-sm font-bold text-slate-900 dark:text-white leading-snug">
+                        <a href="/posts/securing-github-actions-cicd-pipeline-security-guide/" class="hover:text-[#d92338] transition-colors">
+                          Securing GitHub Actions: Complete CI/CD Pipeline Security &amp; Hardening Guide
+                        </a>
+                      </h3>
+                      <p class="text-xs text-slate-600 dark:text-slate-400 line-clamp-2 leading-relaxed">
+                        Secure your CI/CD pipeline against supply chain attacks. Master GitHub Actions hardening: pin commit SHAs, configure OIDC, restrict permissions, and run SAST.
+                      </p>
+                    </div>
+                    <div class="pt-3 mt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-[11px] font-mono">
+                      <span class="text-slate-500">2026-10-15</span>
+                      <a href="/posts/securing-github-actions-cicd-pipeline-security-guide/" class="font-semibold text-[#d92338] hover:underline">Read →</a>
+                    </div>
+                  </article>
+                  <article class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#121824] p-4 flex flex-col justify-between">
+                    <div class="space-y-2">
+                      <a href="/category/security-insights/" class="text-[11px] font-mono font-bold uppercase tracking-wider text-[#d92338] hover:underline">
+                        Security Insights
+                      </a>
+                      <h3 class="text-sm font-bold text-slate-900 dark:text-white leading-snug">
+                        <a href="/posts/linux-least-privilege-sudo-hardening-security/" class="hover:text-[#d92338] transition-colors">
+                          Implementing Least Privilege in Linux: Sudo Hardening &amp; Access Control
+                        </a>
+                      </h3>
+                      <p class="text-xs text-slate-600 dark:text-slate-400 line-clamp-2 leading-relaxed">
+                        Root access is an enterprise liability. Learn how to harden Linux environments by enforcing least privilege through strict sudoers policies, systemd capabilities, and MAC.
+                      </p>
+                    </div>
+                    <div class="pt-3 mt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-[11px] font-mono">
+                      <span class="text-slate-500">2026-10-18</span>
+                      <a href="/posts/linux-least-privilege-sudo-hardening-security/" class="font-semibold text-[#d92338] hover:underline">Read →</a>
+                    </div>
+                  </article>
+                  <article class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#121824] p-4 flex flex-col justify-between">
+                    <div class="space-y-2">
+                      <a href="/category/security-insights/" class="text-[11px] font-mono font-bold uppercase tracking-wider text-[#d92338] hover:underline">
+                        Security Insights
+                      </a>
+                      <h3 class="text-sm font-bold text-slate-900 dark:text-white leading-snug">
+                        <a href="/posts/why-enterprise-ai-security-required-owasp-llm-risks-2026/" class="hover:text-[#d92338] transition-colors">
+                          Why Enterprise AI Security is Mandatory: Navigating 2026 OWASP LLM Risks
+                        </a>
+                      </h3>
+                      <p class="text-xs text-slate-600 dark:text-slate-400 line-clamp-2 leading-relaxed">
+                        Generative AI introduces massive operational risks. Learn why traditional InfoSec fails against prompt injection, excessive agency, and data poisoning in agentic workflows.
+                      </p>
+                    </div>
+                    <div class="pt-3 mt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-[11px] font-mono">
+                      <span class="text-slate-500">2026-10-18</span>
+                      <a href="/posts/why-enterprise-ai-security-required-owasp-llm-risks-2026/" class="font-semibold text-[#d92338] hover:underline">Read →</a>
+                    </div>
+                  </article>
+              </div>
+            </section>
+
             <div class="mt-8 text-center">
               <a href="/" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-mono transition-colors">
                 <span>← Back to All Blog Posts</span>
@@ -548,18 +657,21 @@ if __name__ == &quot;__main__&quot;:
           </article>
         </main>
 
-        <footer class="mt-auto border-t border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-[#0c1017]/50 py-8 text-xs font-mono text-slate-500">
-          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p>© 2026 CyberAiSecure. All rights reserved. · cyberaisecure.com</p>
-            <div class="flex flex-wrap items-center justify-center gap-4">
-              <a href="/about/" class="hover:text-slate-900 dark:hover:text-white transition-colors">About</a>
-              <a href="/contact/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Contact</a>
-              <a href="/disclaimer/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Disclaimer</a>
-              <a href="/privacy/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Privacy Policy</a>
-              <a href="/terms/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Terms of Service</a>
-            </div>
-          </div>
-        </footer>
+        
+    <footer class="mt-auto border-t border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-[#0c1017]/50 py-8 text-xs font-mono text-slate-500">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p>© 2026 CyberAiSecure. All rights reserved. · cyberaisecure.com</p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="/shorts/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Shorts</a>
+          <a href="/feed.xml" class="hover:text-slate-900 dark:hover:text-white transition-colors">RSS Feed</a>
+          <a href="/about/" class="hover:text-slate-900 dark:hover:text-white transition-colors">About</a>
+          <a href="/contact/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Contact</a>
+          <a href="/disclaimer/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Disclaimer</a>
+          <a href="/privacy/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Privacy Policy</a>
+          <a href="/terms/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
       </div>
     </div>
   </body>

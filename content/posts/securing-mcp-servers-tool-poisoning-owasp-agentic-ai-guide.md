@@ -333,8 +333,8 @@ Translate those five Zero Trust stages into your agentic infrastructure using th
 
 ## Related Security Blueprints on CyberAiSecure
 
-* [Preparing for Post-Quantum Cryptography: Migration Roadmap & FIPS Standards Guide](/posts/post-quantum-cryptography-migration-roadmap-fips)
-* [Zero Trust Architecture: Practical Implementation Blueprint for Small Engineering Teams](/posts/zero-trust-architecture-implementation-blueprint-small-teams)
+* [Preparing for Post-Quantum Cryptography: Migration Roadmap & FIPS Standards Guide](/posts/post-quantum-cryptography-migration-roadmap-fips/)
+* [Zero Trust Architecture: Practical Implementation Blueprint for Small Engineering Teams](/posts/zero-trust-architecture-implementation-blueprint-small-teams/)
 
 ---
 

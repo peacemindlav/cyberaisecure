@@ -1,0 +1,105 @@
+name: Manage YouTube Shorts (Admin)
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Admin Action"
+        required: true
+        default: "add"
+        type: choice
+        options:
+          - add
+          - remove
+      youtube_url:
+        description: "YouTube Shorts URL or 11-character Video ID"
+        required: true
+        type: string
+      title:
+        description: "Short Headline / SEO Title (required when adding)"
+        required: false
+        type: string
+      description:
+        description: "1-2 sentence SEO summary for Google Video Search (required when adding)"
+        required: false
+        type: string
+      category:
+        description: "Topic Category"
+        required: false
+        default: "AI Security"
+        type: choice
+        options:
+          - AI Security
+          - CVE Alerts
+          - Cloud & DevSecOps
+          - Linux & Zero Trust
+      duration:
+        description: "Duration (e.g. 0:55)"
+        required: false
+        default: "0:55"
+        type: string
+      related_post_slug:
+        description: "Optional companion article slug (e.g. php2shell-mitigation-guide-critical-rce-vulnerabilities)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  update-shorts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Dependencies
+        run: npm install --legacy-peer-deps
+
+      - name: Update content/shorts.json (Admin)
+        env:
+          SHORT_ACTION: ${{ inputs.action }}
+          SHORT_URL: ${{ inputs.youtube_url }}
+          SHORT_TITLE: ${{ inputs.title }}
+          SHORT_DESC: ${{ inputs.description }}
+          SHORT_CATEGORY: ${{ inputs.category }}
+          SHORT_DURATION: ${{ inputs.duration }}
+          SHORT_RELATED: ${{ inputs.related_post_slug }}
+        run: npx tsx scripts/manage-shorts.ts
+
+      - name: Rebuild Static Site, Sitemap & RSS Feed
+        run: |
+          npm run build
+          rm -rf docs/assets
+          cp -a dist/. docs/
+
+      - name: Commit & Push Updated Shorts Catalog
+        env:
+          SHORT_ACTION: ${{ inputs.action }}
+        run: |
+          git config user.name "CyberAiSecure Admin Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/shorts.json public/sitemap.xml public/feed.xml docs/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(shorts): ${SHORT_ACTION} YouTube Short via admin workflow"
+            git push origin main
+          fi
+
+  deploy-site:
+    needs: update-shorts
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

@@ -5,6 +5,8 @@
 ## Core Pages
 
 - [Home](https://cyberaisecure.com/): Browse all technical security engineering blueprints, CVE mitigation guides, and AI defense analyses.
+- [Security Shorts](https://cyberaisecure.com/shorts/): 60-second vertical YouTube Shorts covering AI security, critical CVEs, Linux hardening, and zero-trust architecture.
+- [RSS Feed](https://cyberaisecure.com/feed.xml): Machine-readable RSS 2.0 feed of all CyberAiSecure engineering articles and security video briefs.
 - [CVE Info](https://cyberaisecure.com/category/cve-info/): Critical vulnerability advisories, pre-execution exploit analyses, and emergency remediation guides.
 - [Security Insights](https://cyberaisecure.com/category/security-insights/): Deep-dive architectures for AI security, zero-trust access control, CI/CD hardening, and post-quantum readiness.
 - [About](https://cyberaisecure.com/about/): Editorial mission, scope of coverage, and technical review standards at CyberAiSecure.

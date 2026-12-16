@@ -12,6 +12,7 @@ export const AdsterraBanner: React.FC = () => {
           srcDoc={`<!DOCTYPE html><html><head><base target="_blank"><style>body{margin:0;padding:0;overflow:hidden;display:flex;justify-content:center;align-items:center;background:transparent;}</style></head><body><script>atOptions={'key':'82aa05d42b853e9f85ecae372d433731','format':'iframe','height':50,'width':320,'params':{}};</script><script src="https://bauval.org/22/82aa05d42b853e9f85ecae372d433731"></script></body></html>`}
           width="320"
           height="50"
+          loading="lazy"
           scrolling="no"
           frameBorder="0"
           className="w-[320px] h-[50px] border-0 overflow-hidden"
