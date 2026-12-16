@@ -106,5 +106,14 @@
       <dc:creator>CyberAiSecure Team</dc:creator>
       <description>Direct prompt injection targets chat interfaces, but indirect injection poisons the AI supply chain. Learn how to defend against poisoned PDFs, emails, and RAG pipelines.</description>
     </item>
+    <item>
+      <title>[Short] What is AI? Explained in 60 Seconds</title>
+      <link>https://cyberaisecure.com/shorts/#short-OG7EaUGMhwo</link>
+      <guid isPermaLink="true">https://cyberaisecure.com/shorts/#short-OG7EaUGMhwo</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <category>AI Security</category>
+      <dc:creator>CyberAiSecure Team</dc:creator>
+      <description>What is AI, and how does artificial intelligence actually work behind the screen</description>
+    </item>
   </channel>
 </rss>

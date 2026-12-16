@@ -1,4 +1,15 @@
 {
   "channelUrl": "https://www.youtube.com/@CyberAiSecure",
-  "shorts": []
+  "shorts": [
+    {
+      "id": "OG7EaUGMhwo",
+      "title": "What is AI? Explained in 60 Seconds",
+      "description": "What is AI, and how does artificial intelligence actually work behind the screen",
+      "category": "AI Security",
+      "duration": "0:60",
+      "isoDuration": "PT60S",
+      "uploadDate": "2026-12-16",
+      "youtubeUrl": "https://www.youtube.com/shorts/OG7EaUGMhwo"
+    }
+  ]
 }
