@@ -1,15 +1,15 @@
 {
-  "channelUrl": "https://www.youtube.com/@VideosOnDailyLife",
+  "channelUrl": "https://www.youtube.com/@cyberaisecure",
   "shorts": [
     {
-      "id": "kyvRAiqHM70",
-      "title": "What is MCP Security? The Biggest AI Agent Risk #openai #aiexplained",
-      "description": "Connecting AI agents to your files, databases, and APIs through Model Context Protocol (MCP) unlocks massive automation—but one malicious tool description or over-privileged server can quietly expose your entire system",
+      "id": "-PeCoQsHiFE",
+      "title": "What Is AI? Meaning & Real-Life Uses",
+      "description": "What is AI and how is artificial intelligence used in daily life? Here's a quick 60-second guide to AI basics and real-world uses.",
       "category": "AI Security",
       "duration": "1:02",
       "isoDuration": "PT1M2S",
-      "uploadDate": "2026-12-16",
-      "youtubeUrl": "https://www.youtube.com/shorts/kyvRAiqHM70"
+      "uploadDate": "2026-12-25",
+      "youtubeUrl": "https://youtube.com/shorts/-PeCoQsHiFE"
     },
     {
       "id": "OG7EaUGMhwo",
